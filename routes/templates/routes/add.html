@@ -1,0 +1,26 @@
+{% extends 'routes/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h3>Add Airport</h3>
+
+<div class="page-layout">
+
+    <!-- LEFT: FORM -->
+    <div class="left-box">
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Save</button>
+        </form>
+    </div>
+
+    <!-- RIGHT: IMAGE -->
+    <div class="right-box">
+        <img src="{% static 'routes/tree.png' %}" alt="Tree">
+    </div>
+
+</div>
+
+{% endblock %}

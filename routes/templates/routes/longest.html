@@ -1,0 +1,27 @@
+{% extends 'routes/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h3>Longest Path</h3>
+
+<div class="page-layout">
+
+    <!-- LEFT: RESULT -->
+    <div class="left-box">
+        {% if node %}
+            <p><strong>Node:</strong> {{ node.code }}</p>
+            <p><strong>Total Distance:</strong> {{ distance }} km</p>
+        {% else %}
+            <p>No data available</p>
+        {% endif %}
+    </div>
+
+    <!-- RIGHT: IMAGE -->
+    <div class="right-box">
+        <img src="{% static 'routes/tree.png' %}" alt="Tree">
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends 'routes/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h3>Shortest Path</h3>
+
+<div class="page-layout">
+
+    <!-- LEFT: FORM + RESULT -->
+    <div class="left-box">
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Find</button>
+        </form>
+
+        {% if distance %}
+            <p><strong>Distance:</strong> {{ distance }} km</p>
+        {% endif %}
+    </div>
+
+    <!-- RIGHT: IMAGE -->
+    <div class="right-box">
+        <img src="{% static 'routes/tree.png' %}" alt="Tree">
+    </div>
+
+</div>
+
+{% endblock %}

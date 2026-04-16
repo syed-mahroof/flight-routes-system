@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flight Routes</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'routes/style.css' %}">
+</head>
+<body>
+    
+<h2>Flight Routes System</h2>
+
+<nav>
+    <a href="/">Add Airport</a> |
+    <a href="/path/">Find Path</a> |
+    <a href="/longest/">Longest</a> |
+    <a href="/shortest/">Shortest</a>
+</nav>
+
+<hr>
+
+{% block content %}{% endblock %}
+</body>
+</html>

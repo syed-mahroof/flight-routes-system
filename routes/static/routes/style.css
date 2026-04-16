@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 20px;
+}
+
+h2 {
+    color: #333;
+}
+
+nav a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: blue;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+form {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    width: 300px;
+    
+}
+
+button {
+    padding: 5px 10px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+.page-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.left-box {
+    flex: 1;
+}
+
+.right-box {
+    flex: 1;
+}
+
+.right-box img {
+    width: 500px;
+    max-width: 100%;
+    border: 1px solid #ccc;
+}
